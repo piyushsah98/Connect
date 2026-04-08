@@ -33,7 +33,7 @@ const RemoteVideo = ({ socketId, stream }) => {
     }
   }, [stream]);
 
-  return <video ref={ref} autoPlay playsInline muted data-socket={socketId} />;
+  return <video ref={ref} autoPlay playsInline data-socket={socketId} />;
 };
 
 const VideoMeet = () => {
