@@ -62,7 +62,3 @@ The repository is organized into two main directories:
 - **Backend**: Node.js and Express, utilizing `bcrypt` for secure authentication and `engine.io` for robust transport management.
 - **Frontend**: Modern JavaScript architecture leveraging `@humanfs` for runtime-agnostic filesystem abstractions and `@humanwhocodes/module-importer` for seamless ESM/CJS compatibility.
 - **Utilities**: Specialized libraries like `get-proto` for prototype management and `es-errors` for standardized error handling.
-
-## License
-
-This project is licensed under the MIT License.
