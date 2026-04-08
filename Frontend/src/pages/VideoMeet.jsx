@@ -12,6 +12,7 @@ import StopScreenShareIcon from '@mui/icons-material/StopScreenShare';
 import ScreenShareIcon from '@mui/icons-material/ScreenShare';
 import ChatIcon from '@mui/icons-material/Chat';
 import server from "../environment";
+import { useNavigate } from "react-router-dom";
 
 const server_url = server;
 
@@ -38,6 +39,7 @@ const RemoteVideo = ({ socketId, stream }) => {
 
 const VideoMeet = () => {
 
+  const navigate = useNavigate();
   const socketRef = useRef();
 
   const socketIdRef = useRef();
@@ -518,7 +520,7 @@ const VideoMeet = () => {
       tracks.forEach(track => track.stop())
     } catch (e) { }
 
-    window.location.href = "/home"
+    navigate("/home");
   }
 
   return (
